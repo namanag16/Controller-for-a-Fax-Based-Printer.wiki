@@ -26,7 +26,8 @@ printer for proper printing of page.
 Entity for each block is deﬁned according to the block diagram (micro-
 architecture.
 The entity description is as follows:
-`library ieee;
+```vhdl
+library ieee;
 use ieee.std logic 1164.all;
 
 ENTITY fax outline IS
@@ -89,4 +90,4 @@ count: IN bit;
 data en: OUT bit;
 row count: IN bit;
 );
-END controller;`
+END controller;```
