@@ -63,19 +63,17 @@ asserts a pulse for one clock (while transmitting the last byte of that row) to
 indicate the stepper motor to move one row ahead. 
 15. Assume the motor resets itself to initial position automatically after 
 completing one entire page (in zero time). 
-16. Any further assumption / detail which you feel is relevant for 
-implementation is to be documented in the final report. 
+16. Any further assumption / detail that is relevant for 
+implementation documented in the final report. 
 
-Deliverables:  
+### Deliverables:  
 1. VHDL Entity description of each and every block which will 
-be used in your design. It should also contain the micro-architecture 
+be used in the design. It also contains the micro-architecture 
 description in the form of block diagram, clearly showing the 
-interconnections between all internal and external ports in the system in a 
-pdf. 
+interconnections between all internal and external ports in the system.
 
-2. Code for architecture of all the entities expected. It could 
-have functional bugs, but should be cleared of simulation errors. 
+2. Code for architecture of all the entities. 
 
-3. Report should contain the short documentation of all 
+3. Report containing short documentation of all 
 internal blocks, clearly stating any assumption or simplification made. It 
 contains description of any test cases developed and good enough testbench. 
